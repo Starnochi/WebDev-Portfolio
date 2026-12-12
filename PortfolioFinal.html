@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chino Franz Partible | Portfolio</title>
+    <link rel="stylesheet" href="PortfolioFinalCSS.css">
+</head>
+
+<body>
+<header id="home">
+    <nav>
+    <span class="logo">Chino Franz Partible</span>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button id="themeBtn" type="button">Dark mode</button></li>
+    </ul>
+    </nav>    
+</header>
+
+<div class="hero">
+        <div class="hero-text">
+            <h1>Welcome to My Portfolio Website!</h1>
+            <p id="greeting" class="lead">Hello! I am Chino Franz Partible, an aspiring database administrator.</p>
+            <p>I enjoy organizing data so that it is accurate, secure, and easy to find. 
+                Take a look around to learn more about me and my work.</p>
+            <a class="btn" href="#projects">See my projects</a>
+        </div>
+        <img class="profile" src="images/Profile1.jpg" alt="Profile picture of Chino Franz Partible">
+</div>
+
+<main>
+<section id="about">
+    <h2>About Me</h2>
+    <div class="two-col">
+            <div>
+                <h3>Personal Background</h3>
+                <p>I am a student from the Polytechnic University of the Philippines (PUP) who became curious about how apps and websites store and protect their information. 
+                    That curiosity led me to databases, and I now enjoy designing tables, writing queries, and keeping data organized.</p>
+                <h3>Educational Background</h3>
+                <ol>
+                    <li>Elementary: New Era Elementary School</li>
+                    <li>Junior High School: New Era high School</li>
+                    <li>Senior High School: San Francisco High School</li>
+                    <li>College: Polytechnic University of the Philippines</li>
+                </ol>
+            </div>
+        <div>
+            <h3>Hobbies and Interests</h3>
+            <ul>
+                <li>Playing video games</li>
+                <li>Listening to music</li>
+                <li>Cooking and baking</li>
+                <li>Learning new programming skills</li>
+            </ul>
+            <h3>Goals and Ambitions</h3>
+            <ul>
+                <li>Finish my studies</li>
+                <li>Earn a database certification such as Oracle or Microsoft SQL Server</li>
+                <li>Land an internship as a junior database administrator</li>
+                <li>Help companies keep their data safe, fast, and reliable</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+        <h2>Skills</h2>
+    <div class="two-col">
+        <div>
+            <h3>Technical Skills</h3>
+            <div class="bar-label">SQL <span>85%</span></div>
+            <div class="bar"><div style="width:85%"></div></div>
+            <div class="bar-label">HTML <span>70%</span></div>
+            <div class="bar"><div style="width:70%"></div></div>
+            <div class="bar-label">COBOL <span>55%</span></div>
+            <div class="bar"><div style="width:55%"></div></div>
+            <div class="bar-label">CSS <span>50%</span></div>
+            <div class="bar"><div style="width:50%"></div></div>
+            <div class="bar-label">JavaScript <span>40%</span></div>
+            <div class="bar"><div style="width:40%"></div></div>
+        </div>
+
+        <div>
+            <h3>Skills Summary</h3>
+            <table>
+                <thead>
+                    <tr><th>Skill</th><th>Type</th><th>Level</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>SQL</td><td>Technical</td><td>Advanced beginner</td></tr>
+                    <tr><td>HTML</td><td>Technical</td><td>Intermediate</td></tr>
+                    <tr><td>COBOL</td><td>Technical</td><td>Beginner</td></tr>
+                    <tr><td>Communication</td><td>Soft skill</td><td>Good</td></tr>
+                    <tr><td>Problem Solving</td><td>Soft skill</td><td>Good</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects and Gallery</h2>
+    <div class="gallery">
+        <figure>
+            <a href="file/InfoMan Project.pdf" target="_blank" rel="noopener">
+                <img src="images/InfoMan Proj.png" alt="First page of my SQL project document">
+            </a>
+            <figcaption>
+                Information Management Final Project<br>
+                <a href="file/InfoMan Project.pdf" target="_blank" rel="noopener">View PDF</a>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <a href="https://drive.google.com/drive/folders/1VKo-CTxsOcG58i88ltJnLmGRtkdZGaxh?usp=drive_link" target="_blank" rel="noopener">
+                <img src="images/WebDev Act.png" alt="Preview of my Personal Website Assessment">
+            </a>
+            <figcaption>
+                Personal Website Assessment<br>
+                <a href="https://drive.google.com/drive/folders/1VKo-CTxsOcG58i88ltJnLmGRtkdZGaxh?usp=drive_link" target="_blank" rel="noopener">View on Google Drive</a>
+            </figcaption>
+        </figure>
+
+        <figure>
+            <img src="images/Cert.png" alt="IBM Intro to Cloud Certificate">
+            <figcaption>Certificate: Introduction to Cloud</figcaption>
+        </figure>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name">
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea>
+
+        <button type="submit" class="btn">Send message</button>
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Chino Franz Partible. Built with HTML, CSS, and JavaScript.</p>
+</footer>
+
+<script src="PortfolioFinalJavaScript.js"></script>
+</body>
+</html>
